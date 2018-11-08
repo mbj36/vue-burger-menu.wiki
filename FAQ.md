@@ -9,3 +9,7 @@ I have tried it. Now, it looks better. (https://codesandbox.io/s/n3m0zx1zwp) In 
 
 Or
 hide it for non zero window position or unhide it for a while if currentY position decrease on onscroll event.(means scroll UP)
+<br><br>
+#### What would you recommend the best way is to override or change the css?
+you can simply try by adding style to your component in which you are importing "vue-burger-menu".
+if this does not work for you try adding style in mounted function. If not working for you, open an issue.
