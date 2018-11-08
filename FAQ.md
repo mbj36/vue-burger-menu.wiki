@@ -12,4 +12,4 @@ hide it for non zero window position or unhide it for a while if currentY positi
 <br><br>
 #### What would you recommend the best way is to override or change the css?
 you can simply try by adding style to your component in which you are importing "vue-burger-menu".
-if this does not work for you try adding style in mounted function. If this not works for you, open an issue.
+Or you can try adding style in mounted function. If this not works for you, open an issue.
