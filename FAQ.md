@@ -51,3 +51,5 @@ Vue.component('PushRotateMenu', PushRotate)
    div#page-wrap
     ...
 ```
+#### 4) Is there anyway to open and close the drawer programatically?
+For example, in case we need to use another button or link instead of the built-in hamburger menu?
