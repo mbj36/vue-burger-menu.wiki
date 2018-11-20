@@ -53,3 +53,16 @@ Vue.component('PushRotateMenu', PushRotate)
 ```
 #### 4) Is there anyway to open and close the drawer programatically?
 For example, in case we need to use another button or link instead of the built-in hamburger menu?
+
+There is a hacky way i just tried here - https://codesandbox.io/s/xo0976yq5z
+
+You can use `isOpen` and set the state. Let me know if it works for you.
+
+PS - Above solution can only work if you pass both open and close function and completely not use the burger button by disabling it
+
+You can disable burger Button by 
+```
+.bm-burger-button {
+   display: none
+}
+```
